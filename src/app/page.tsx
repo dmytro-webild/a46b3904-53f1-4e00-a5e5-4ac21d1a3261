@@ -10,7 +10,7 @@ import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleAp
 import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
-import { Activity, Upload, Image as ImageIcon } from "lucide-react";
+import { Activity, Upload } from "lucide-react";
 import { useState } from "react";
 
 export default function LandingPage() {
